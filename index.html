@@ -1,361 +1,300 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html dir="rtl" lang="ar">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>اختبار الكيمياء - الوحدة الثانية: الكيمياء الكهربائية</title>
+    <title>اختبار شامل: الوحدة الثانية - المحاليل (100 سؤال)</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
-
-        body {
-            font-family: 'Tajawal', sans-serif;
-            background-color: #f0f4f8;
-            color: #333;
-            margin: 0;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
-
-        h1 {
-            text-align: center;
-            color: #2c3e50;
-            margin-bottom: 10px;
-        }
-
-        h2 {
-            text-align: center;
-            color: #34495e;
-            font-size: 1.2rem;
-            margin-bottom: 30px;
-        }
-
-        .question-box {
-            background: #fff;
-            border: 1px solid #e0e0e0;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 20px;
-            position: relative;
-        }
-
-        .question-title {
-            font-weight: bold;
-            font-size: 1.1rem;
-            margin-bottom: 15px;
-            color: #2980b9;
-        }
-
-        .options {
-            list-style-type: none;
-            padding: 0;
-        }
-
-        .option {
-            background: #f9f9f9;
-            margin: 8px 0;
-            padding: 12px;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: background 0.3s;
-            border: 1px solid #eee;
-        }
-
-        .option:hover {
-            background: #eef2f5;
-        }
-
-        .option.correct {
-            background-color: #d4edda;
-            border-color: #c3e6cb;
-            color: #155724;
-        }
-
-        .option.wrong {
-            background-color: #f8d7da;
-            border-color: #f5c6cb;
-            color: #721c24;
-        }
-
-        .controls {
-            text-align: center;
-            margin-top: 30px;
-        }
-
-        button {
-            background-color: #3498db;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            font-size: 1rem;
-            border-radius: 5px;
-            cursor: pointer;
-            font-family: 'Tajawal', sans-serif;
-        }
-
-        button:hover {
-            background-color: #2980b9;
-        }
-
-        .result-box {
-            text-align: center;
-            font-size: 1.5rem;
-            font-weight: bold;
-            margin-top: 20px;
-            padding: 20px;
-            display: none;
-        }
-        
-        .chem-formula {
-            direction: ltr;
-            display: inline-block;
-        }
+        body { font-family: Tahoma, sans-serif; background: #f4f4f4; padding: 20px; line-height: 1.6; }
+        .container { max-width: 950px; margin: 0 auto; background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2980b9; border-bottom: 2px solid #eee; padding-bottom: 15px; }
+        .q-box { margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px; background: #fafafa; }
+        .q-text { font-weight: bold; margin-bottom: 10px; color: #34495e; }
+        .options label { display: block; margin-bottom: 5px; cursor: pointer; }
+        .options input { margin-left: 10px; }
+        button { display: block; width: 100%; padding: 15px; background: #27ae60; color: #fff; border: none; font-size: 18px; cursor: pointer; border-radius: 5px; margin-top: 20px; }
+        button:hover { background: #2ecc71; }
+        #results { display: none; margin-top: 30px; padding: 20px; background: #ecf0f1; border-radius: 5px; }
+        .key-item { margin-bottom: 5px; border-bottom: 1px solid #ccc; padding: 5px; }
+        .section-header { background: #3498db; color: #fff; padding: 8px; margin: 30px 0 15px 0; border-radius: 4px; }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <h1>اختبار الكيمياء - الصف الثاني عشر</h1>
-    <h2>الوحدة الثانية: الكيمياء الكهربائية (أعداد التأكسد، الخلايا الغلفانية، التحليل الكهربائي)</h2>
+    <h1>بنك أسئلة الكيمياء - الوحدة الثانية (100 سؤال)</h1>
     
-    <div id="quiz-container">
+    <div class="section-header">القسم الأول: تصنيف المحاليل وعملية الذوبان</div>
+
+    <div class="q-box"><div class="q-text">1. أي من المخاليط التالية يُظهر "ظاهرة تندال" بوضوح؟</div>
+        <div class="options"><label><input type="radio" name="q1"> أ) محلول السكر في الماء</label><label><input type="radio" name="q1"> ب) محلول ملح الطعام</label><label><input type="radio" name="q1"> ج) الضباب (مخلوط غروي)</label><label><input type="radio" name="q1"> د) الهواء الجوي النقي</label></div></div>
+
+    <div class="q-box"><div class="q-text">2. المذيب في "مملغم الفضة" (حشوة الأسنان) يكون في الحالة:</div>
+        <div class="options"><label><input type="radio" name="q2"> أ) السائلة (الزئبق)</label><label><input type="radio" name="q2"> ب) الصلبة (الفضة)</label><label><input type="radio" name="q2"> ج) الغازية</label><label><input type="radio" name="q2"> د) الغروية</label></div></div>
+
+    <div class="q-box"><div class="q-text">3. حجم جسيمات المذاب في المحاليل الحقيقية يتراوح عادة:</div>
+        <div class="options"><label><input type="radio" name="q3"> أ) أكبر من 1000 nm</label><label><input type="radio" name="q3"> ب) بين 1 nm و 1000 nm</label><label><input type="radio" name="q3"> ج) أقل من 1 nm</label><label><input type="radio" name="q3"> د) مرئية بالعين المجردة</label></div></div>
+
+    <div class="q-box"><div class="q-text">4. أي المواد التالية تذوب في الماء بسبب تكوين روابط هيدروجينية؟</div>
+        <div class="options"><label><input type="radio" name="q4"> أ) NaCl</label><label><input type="radio" name="q4"> ب) CCl₄</label><label><input type="radio" name="q4"> ج) CH₃OH (الميثانول)</label><label><input type="radio" name="q4"> د) C₆H₆ (البنزين)</label></div></div>
+
+    <div class="q-box"><div class="q-text">5. قاعدة "الشبيه يذيب شبيهه" تعني أن المذيبات غير القطبية تذيب:</div>
+        <div class="options"><label><input type="radio" name="q5"> أ) المركبات الأيونية</label><label><input type="radio" name="q5"> ب) المركبات القطبية</label><label><input type="radio" name="q5"> ج) المركبات غير القطبية</label><label><input type="radio" name="q5"> د) الأملاح المائية</label></div></div>
+
+    <div class="q-box"><div class="q-text">6. أي الخطوات التالية في عملية الذوبان تكون دائماً "ماصة للطاقة"؟</div>
+        <div class="options"><label><input type="radio" name="q6"> أ) فصل جزيئات المذاب عن بعضها</label><label><input type="radio" name="q6"> ب) خلط المذاب مع المذيب</label><label><input type="radio" name="q6"> ج) تكوين روابط جديدة بين المذاب والمذيب</label><label><input type="radio" name="q6"> د) (أ) و (ج) معاً</label></div></div>
+
+    <div class="q-box"><div class="q-text">7. عند إذابة هيدروكسيد الصوديوم (NaOH) في الماء ترتفع درجة حرارة المحلول، وهذا يعني أن:</div>
+        <div class="options"><label><input type="radio" name="q7"> أ) طاقة تفكك الشبكة البلورية أكبر من طاقة الإماهة</label><label><input type="radio" name="q7"> ب) طاقة الإماهة (الترابط) أكبر من طاقة فصل الجسيمات</label><label><input type="radio" name="q7"> ج) المحلول فوق مشبع</label><label><input type="radio" name="q7"> د) الذوبان ماص للحرارة</label></div></div>
+
+    <div class="q-box"><div class="q-text">8. المحلول "فوق المشبع" هو محلول:</div>
+        <div class="options"><label><input type="radio" name="q8"> أ) يحتوي على مذاب أقل من حد التشبع</label><label><input type="radio" name="q8"> ب) في حالة اتزان ديناميكي مع المذاب غير المذاب</label><label><input type="radio" name="q8"> ج) يحوي مذاباً أكثر من اللازم للتشبع عند نفس الحرارة (غير مستقر)</label><label><input type="radio" name="q8"> د) يحتوي على راسب دائماً</label></div></div>
+
+    <div class="q-box"><div class="q-text">9. أي الأملاح التالية تتوقع أن يكون شحيح الذوبان في الماء؟</div>
+        <div class="options"><label><input type="radio" name="q9"> أ) NaNO₃</label><label><input type="radio" name="q9"> ب) K₂SO₄</label><label><input type="radio" name="q9"> ج) AgCl</label><label><input type="radio" name="q9"> د) NH₄Cl</label></div></div>
+
+    <div class="q-box"><div class="q-text">10. المخلوط الذي تنفصل مكوناته بالترويق (الترك لفترة) هو:</div>
+        <div class="options"><label><input type="radio" name="q10"> أ) المحلول الحقيقي</label><label><input type="radio" name="q10"> ب) المخلوط الغروي</label><label><input type="radio" name="q10"> ج) المخلوط المعلق</label><label><input type="radio" name="q10"> د) السبيكة</label></div></div>
+
+    <div class="section-header">القسم الثاني: العوامل المؤثرة في الذائبية وقانون هنري</div>
+
+    <div class="q-box"><div class="q-text">11. تزداد ذائبية معظم المواد الصلبة في السوائل بـ:</div>
+        <div class="options"><label><input type="radio" name="q11"> أ) خفض درجة الحرارة</label><label><input type="radio" name="q11"> ب) زيادة الضغط</label><label><input type="radio" name="q11"> ج) رفع درجة الحرارة</label><label><input type="radio" name="q11"> د) تقليل مساحة السطح</label></div></div>
+
+    <div class="q-box"><div class="q-text">12. العلاقة بين ذائبية الغازات والضغط الجزئي للغاز فوق السائل يفسرها قانون:</div>
+        <div class="options"><label><input type="radio" name="q12"> أ) بويل</label><label><input type="radio" name="q12"> ب) شارل</label><label><input type="radio" name="q12"> ج) هنري</label><label><input type="radio" name="q12"> د) راؤول</label></div></div>
+
+    <div class="q-box"><div class="q-text">13. إذا كانت ذائبية غاز عند ضغط 2 atm هي 0.04 g/L، فكم تكون عند 5 atm؟</div>
+        <div class="options"><label><input type="radio" name="q13"> أ) 0.08 g/L</label><label><input type="radio" name="q13"> ب) 0.1 g/L</label><label><input type="radio" name="q13"> ج) 0.02 g/L</label><label><input type="radio" name="q13"> د) 0.2 g/L</label></div></div>
+
+    <div class="q-box"><div class="q-text">14. "التلوث الحراري" يؤدي لموت الأسماك لأن ارتفاع درجة حرارة الماء يسبب:</div>
+        <div class="options"><label><input type="radio" name="q14"> أ) زيادة ذائبية الأكسجين</label><label><input type="radio" name="q14"> ب) نقص ذائبية الأكسجين</label><label><input type="radio" name="q14"> ج) زيادة ذائبية الأملاح السامة</label><label><input type="radio" name="q14"> د) تجمد الماء</label></div></div>
+
+    <div class="q-box"><div class="q-text">15. أي الغازات التالية له أعلى ذائبية في الماء عند نفس الظروف؟</div>
+        <div class="options"><label><input type="radio" name="q15"> أ) He</label><label><input type="radio" name="q15"> ب) N₂</label><label><input type="radio" name="q15"> ج) O₂</label><label><input type="radio" name="q15"> د) NH₃ (لأنه قطبي ويكون روابط هيدروجينية)</label></div></div>
+
+    <div class="q-box"><div class="q-text">16. في قانون هنري (S = kP)، تعتمد قيمة الثابت k على:</div>
+        <div class="options"><label><input type="radio" name="q16"> أ) نوع الغاز والمذيب ودرجة الحرارة</label><label><input type="radio" name="q16"> ب) الضغط فقط</label><label><input type="radio" name="q16"> ج) حجم المحلول</label><label><input type="radio" name="q16"> د) تركيز المذاب</label></div></div>
+
+    <div class="q-box"><div class="q-text">17. غواص يصعد للسطح بسرعة، قد يصاب بـ "داء الغواص" بسبب:</div>
+        <div class="options"><label><input type="radio" name="q17"> أ) زيادة ذائبية النيتروجين في دمه</label><label><input type="radio" name="q17"> ب) نقصان ذائبية النيتروجين وتكون فقاعات في دمه</label><label><input type="radio" name="q17"> ج) زيادة ذائبية الأكسجين</label><label><input type="radio" name="q17"> د) انخفاض درجة حرارة جسمه</label></div></div>
+
+    <div class="q-box"><div class="q-text">18. ذائبية كبريتات الصوديوم (Na₂SO₄) تكون أعلى ما يمكن عند درجة حرارة:</div>
+        <div class="options"><label><input type="radio" name="q18"> أ) 0 °C</label><label><input type="radio" name="q18"> ب) 32.4 °C (تقريباً، ثم تقل قليلاً)</label><label><input type="radio" name="q18"> ج) 100 °C</label><label><input type="radio" name="q18"> د) لا تتأثر بالحرارة</label></div></div>
+
+    <div class="q-box"><div class="q-text">19. ذائبية الغازات في السوائل ______ بزيادة الضغط، و ______ بزيادة الحرارة.</div>
+        <div class="options"><label><input type="radio" name="q19"> أ) تقل، تزيد</label><label><input type="radio" name="q19"> ب) تزيد، تزيد</label><label><input type="radio" name="q19"> ج) تزيد، تقل</label><label><input type="radio" name="q19"> د) تقل، تقل</label></div></div>
+
+    <div class="q-box"><div class="q-text">20. أي العبارات التالية خاطئة بخصوص الذائبية؟</div>
+        <div class="options"><label><input type="radio" name="q20"> أ) التحريك يزيد من سرعة الذوبان ولا يغير الذائبية</label><label><input type="radio" name="q20"> ب) مسحوق السكر يذوب أسرع من مكعب السكر</label><label><input type="radio" name="q20"> ج) الضغط يؤثر بشكل كبير على ذائبية المواد الصلبة</label><label><input type="radio" name="q20"> د) الذائبية خاصية مميزة للمادة</label></div></div>
+
+    <div class="section-header">القسم الثالث: حسابات التراكيز</div>
+
+    <div class="q-box"><div class="q-text">21. المولالية (m) هي عدد مولات المذاب في:</div>
+        <div class="options"><label><input type="radio" name="q21"> أ) 1 لتر من المحلول</label><label><input type="radio" name="q21"> ب) 1 كغم من المحلول</label><label><input type="radio" name="q21"> ج) 1 كغم من المذيب</label><label><input type="radio" name="q21"> د) 100 غرام من المذيب</label></div></div>
+
+    <div class="q-box"><div class="q-text">22. أذيب 4 غرام من NaOH (الكتلة المولية = 40 g/mol) في كمية من الماء لعمل 500 mL محلول. المولارية (M) هي:</div>
+        <div class="options"><label><input type="radio" name="q22"> أ) 0.1 M</label><label><input type="radio" name="q22"> ب) 0.2 M</label><label><input type="radio" name="q22"> ج) 0.5 M</label><label><input type="radio" name="q22"> د) 2.0 M</label></div></div>
+
+    <div class="q-box"><div class="q-text">23. ما التركيز المولالي لمحلول يحتوي على 10 غرام NaCl (الكتلة المولية = 58.5) مذاب في 200 غرام ماء؟</div>
+        <div class="options"><label><input type="radio" name="q23"> أ) 0.42 m</label><label><input type="radio" name="q23"> ب) 0.85 m</label><label><input type="radio" name="q23"> ج) 1.71 m</label><label><input type="radio" name="q23"> د) 0.17 m</label></div></div>
+
+    <div class="q-box"><div class="q-text">24. الكسر المولي للمذاب في محلول يحتوي 2 مول مذاب و 8 مول مذيب هو:</div>
+        <div class="options"><label><input type="radio" name="q24"> أ) 0.20</label><label><input type="radio" name="q24"> ب) 0.25</label><label><input type="radio" name="q24"> ج) 0.80</label><label><input type="radio" name="q24"> د) 4.0</label></div></div>
+
+    <div class="q-box"><div class="q-text">25. وحدة قياس المولالية هي:</div>
+        <div class="options"><label><input type="radio" name="q25"> أ) mol/L</label><label><input type="radio" name="q25"> ب) g/L</label><label><input type="radio" name="q25"> ج) mol/kg</label><label><input type="radio" name="q25"> د) ليس لها وحدة</label></div></div>
+
+    <div class="q-box"><div class="q-text">26. محلول تركيزه 2 M وحجمه 100 mL، كم عدد مولات المذاب فيه؟</div>
+        <div class="options"><label><input type="radio" name="q26"> أ) 0.02 mol</label><label><input type="radio" name="q26"> ب) 0.2 mol</label><label><input type="radio" name="q26"> ج) 2.0 mol</label><label><input type="radio" name="q26"> د) 200 mol</label></div></div>
+
+    <div class="q-box"><div class="q-text">27. لتخفيف محلول حمض مركز، يجب:</div>
+        <div class="options"><label><input type="radio" name="q27"> أ) إضافة الماء للحمض بسرعة</label><label><input type="radio" name="q27"> ب) إضافة الحمض للماء ببطء مع التحريك</label><label><input type="radio" name="q27"> ج) تسخين الحمض ثم إضافة الماء</label><label><input type="radio" name="q27"> د) خلطهما في وعاء مغلق</label></div></div>
+
+    <div class="q-box"><div class="q-text">28. أي وحدات التركيز التالية لا تتأثر بتغير درجة الحرارة؟</div>
+        <div class="options"><label><input type="radio" name="q28"> أ) المولارية</label><label><input type="radio" name="q28"> ب) النسبة المئوية بالحجم</label><label><input type="radio" name="q28"> ج) المولالية</label><label><input type="radio" name="q28"> د) g/L</label></div></div>
+
+    <div class="q-box"><div class="q-text">29. إذا كانت النسبة المئوية بالكتلة لمحلول السكر 10%، فهذا يعني:</div>
+        <div class="options"><label><input type="radio" name="q29"> أ) 10g سكر في 100g ماء</label><label><input type="radio" name="q29"> ب) 10g سكر في 90g ماء</label><label><input type="radio" name="q29"> ج) 10g سكر في 1000g محلول</label><label><input type="radio" name="q29"> د) 10 mol سكر في 100g محلول</label></div></div>
+
+    <div class="q-box"><div class="q-text">30. محلول مائي كثافته 1 g/mL، إذا كانت مولاريته 1 M، فإن مولاليته تكون تقريباً:</div>
+        <div class="options"><label><input type="radio" name="q30"> أ) أقل من 1 m</label><label><input type="radio" name="q30"> ب) تساوي 1 m (للمحاليل المخففة جداً)</label><label><input type="radio" name="q30"> ج) أكبر من 1 m</label><label><input type="radio" name="q30"> د) لا يمكن التحديد</label></div></div>
+
+    <div class="section-header">القسم الرابع: الضغط البخاري ودرجة الغليان</div>
+
+    <div class="q-box"><div class="q-text">31. الضغط البخاري للمحلول الذي يحتوي مذاباً غير متطاير يكون دائماً:</div>
+        <div class="options"><label><input type="radio" name="q31"> أ) أعلى من المذيب النقي</label><label><input type="radio" name="q31"> ب) أقل من المذيب النقي</label><label><input type="radio" name="q31"> ج) مساوياً للمذيب النقي</label><label><input type="radio" name="q31"> د) لا علاقة له بالمذاب</label></div></div>
+
+    <div class="q-box"><div class="q-text">32. يعتمد مقدار الانخفاض في الضغط البخاري على:</div>
+        <div class="options"><label><input type="radio" name="q32"> أ) نوع المذاب</label><label><input type="radio" name="q32"> ب) عدد جسيمات المذاب (الكسر المولي)</label><label><input type="radio" name="q32"> ج) حجم المحلول</label><label><input type="radio" name="q32"> د) كثافة المذاب</label></div></div>
+
+    <div class="q-box"><div class="q-text">33. أي المحاليل التالية (بنفس التركيز المولالي) له أقل ضغط بخاري؟</div>
+        <div class="options"><label><input type="radio" name="q33"> أ) جلوكوز</label><label><input type="radio" name="q33"> ب) NaCl</label><label><input type="radio" name="q33"> ج) MgCl₂</label><label><input type="radio" name="q33"> د) AlCl₃ (لأنه يعطي 4 أيونات)</label></div></div>
+
+    <div class="q-box"><div class="q-text">34. العلاقة الرياضية للارتفاع في درجة الغليان هي:</div>
+        <div class="options"><label><input type="radio" name="q34"> أ) ΔTb = Kb × M</label><label><input type="radio" name="q34"> ب) ΔTb = Kb × m × i</label><label><input type="radio" name="q34"> ج) ΔTb = Kb / m</label><label><input type="radio" name="q34"> د) ΔTb = m / Kb</label></div></div>
+
+    <div class="q-box"><div class="q-text">35. قيمة i (معامل فانت هوف) لمركب Na₂SO₄ (بافتراض التفكك التام):</div>
+        <div class="options"><label><input type="radio" name="q35"> أ) 1</label><label><input type="radio" name="q35"> ب) 2</label><label><input type="radio" name="q35"> ج) 3</label><label><input type="radio" name="q35"> د) 4</label></div></div>
+
+    <div class="q-box"><div class="q-text">36. أذيب 1 مول من سكر في 1 كغم ماء. ما درجة غليان المحلول؟ (Kb للماء = 0.52 °C/m)</div>
+        <div class="options"><label><input type="radio" name="q36"> أ) 100.52 °C</label><label><input type="radio" name="q36"> ب) 101.04 °C</label><label><input type="radio" name="q36"> ج) 99.48 °C</label><label><input type="radio" name="q36"> د) 0.52 °C</label></div></div>
+
+    <div class="q-box"><div class="q-text">37. وجود مذاب غير متطاير في سائل يؤدي إلى:</div>
+        <div class="options"><label><input type="radio" name="q37"> أ) رفع درجة التجمد وخفض درجة الغليان</label><label><input type="radio" name="q37"> ب) خفض درجة التجمد ورفع درجة الغليان</label><label><input type="radio" name="q37"> ج) رفع كل من درجتي التجمد والغليان</label><label><input type="radio" name="q37"> د) خفض كل من درجتي التجمد والغليان</label></div></div>
+
+    <div class="q-box"><div class="q-text">38. ثابت الارتفاع في درجة الغليان (Kb) يعتمد على:</div>
+        <div class="options"><label><input type="radio" name="q38"> أ) طبيعة المذاب</label><label><input type="radio" name="q38"> ب) تركيز المحلول</label><label><input type="radio" name="q38"> ج) طبيعة المذيب</label><label><input type="radio" name="q38"> د) درجة الحرارة</label></div></div>
+
+    <div class="q-box"><div class="q-text">39. محلول تركيزه 0.5 m من CaCl₂. الارتفاع المتوقع في درجة غليانه مقارنة بمحلول سكر تركيزه 0.5 m يكون:</div>
+        <div class="options"><label><input type="radio" name="q39"> أ) مساوياً له</label><label><input type="radio" name="q39"> ب) ضعف القيمة</label><label><input type="radio" name="q39"> ج) ثلاثة أضعاف القيمة</label><label><input type="radio" name="q39"> د) نصف القيمة</label></div></div>
+
+    <div class="q-box"><div class="q-text">40. عند تساوي الضغط البخاري للسائل مع الضغط الجوي، فإن السائل:</div>
+        <div class="options"><label><input type="radio" name="q40"> أ) يتجمد</label><label><input type="radio" name="q40"> ب) يغلي</label><label><input type="radio" name="q40"> ج) يتسامى</label><label><input type="radio" name="q40"> د) يتكثف</label></div></div>
+
+    <div class="section-header">القسم الخامس: الانخفاض في درجة التجمد والضغط الأسموزي</div>
+
+    <div class="q-box"><div class="q-text">41. الانخفاض في درجة التجمد لمحلول 1 m NaCl مقارنة بـ 1 m جلوكوز يكون:</div>
+        <div class="options"><label><input type="radio" name="q41"> أ) النصف</label><label><input type="radio" name="q41"> ب) الضعف تقريباً</label><label><input type="radio" name="q41"> ج) متساوياً</label><label><input type="radio" name="q41"> د) أربع أضعاف</label></div></div>
+
+    <div class="q-box"><div class="q-text">42. أذيب 6.2 g من جلايكول الإيثيلين (Mr=62) في 100 g ماء. ما درجة التجمد؟ (Kf=1.86)</div>
+        <div class="options"><label><input type="radio" name="q42"> أ) -0.186 °C</label><label><input type="radio" name="q42"> ب) -1.86 °C</label><label><input type="radio" name="q42"> ج) -3.72 °C</label><label><input type="radio" name="q42"> د) -0.93 °C</label></div></div>
+
+    <div class="q-box"><div class="q-text">43. يُستخدم الملح لإذابة الجليد على الطرقات لأنه:</div>
+        <div class="options"><label><input type="radio" name="q43"> أ) يرفع درجة حرارة الجليد</label><label><input type="radio" name="q43"> ب) يخفض درجة تجمد الماء</label><label><input type="radio" name="q43"> ج) يزيد الاحتكاك</label><label><input type="radio" name="q43"> د) يتفاعل كيميائياً مع الماء</label></div></div>
+
+    <div class="q-box"><div class="q-text">44. الضغط الأسموزي يعتمد طردياً على:</div>
+        <div class="options"><label><input type="radio" name="q44"> أ) المولارية ودرجة الحرارة المطلقة</label><label><input type="radio" name="q44"> ب) المولالية فقط</label><label><input type="radio" name="q44"> ج) نوع المذاب</label><label><input type="radio" name="q44"> د) الضغط الجوي</label></div></div>
+
+    <div class="q-box"><div class="q-text">45. عند وضع خلية دم حمراء في محلول ملحي مركز (عالي التركيز)، فإنها:</div>
+        <div class="options"><label><input type="radio" name="q45"> أ) تنتفخ وتنفجر</label><label><input type="radio" name="q45"> ب) تنكمش (تفقد الماء)</label><label><input type="radio" name="q45"> ج) لا تتأثر</label><label><input type="radio" name="q45"> د) تمتص الملح</label></div></div>
+
+    <div class="q-box"><div class="q-text">46. المحلول الذي له نفس الضغط الأسموزي للدم يسمى محلولاً:</div>
+        <div class="options"><label><input type="radio" name="q46"> أ) مفرط التركيز (Hypertonic)</label><label><input type="radio" name="q46"> ب) منخفض التركيز (Hypotonic)</label><label><input type="radio" name="q46"> ج) متساوي التركيز (Isotonic)</label><label><input type="radio" name="q46"> د) مشبعاً</label></div></div>
+
+    <div class="q-box"><div class="q-text">47. يستخدم الضغط الأسموزي بشكل رئيسي لتحديد:</div>
+        <div class="options"><label><input type="radio" name="q47"> أ) درجات الغليان</label><label><input type="radio" name="q47"> ب) الكتل المولية للمركبات الكبيرة (البروتينات والبوليمرات)</label><label><input type="radio" name="q47"> ج) كثافة السوائل</label><label><input type="radio" name="q47"> د) حرارة التفاعل</label></div></div>
+
+    <div class="q-box"><div class="q-text">48. المعادلة π = MRT تمثل قانون:</div>
+        <div class="options"><label><input type="radio" name="q48"> أ) هنري</label><label><input type="radio" name="q48"> ب) راؤول</label><label><input type="radio" name="q48"> ج) فانت هوف للضغط الأسموزي</label><label><input type="radio" name="q48"> د) دالتون</label></div></div>
+
+    <div class="q-box"><div class="q-text">49. الخاصية الجامعة التي تكون قيمتها أكبر ما يمكن عند القياس (مما يسهل قياسها بدقة) هي:</div>
+        <div class="options"><label><input type="radio" name="q49"> أ) الارتفاع في الغليان</label><label><input type="radio" name="q49"> ب) الانخفاض في التجمد</label><label><input type="radio" name="q49"> ج) الضغط الأسموزي</label><label><input type="radio" name="q49"> د) الانخفاض في الضغط البخاري</label></div></div>
+
+    <div class="q-box"><div class="q-text">50. في عملية التحلية بالأسموزية المعاكسة، يتم تطبيق ضغط:</div>
+        <div class="options"><label><input type="radio" name="q50"> أ) أقل من الضغط الأسموزي</label><label><input type="radio" name="q50"> ب) مساوٍ للضغط الأسموزي</label><label><input type="radio" name="q50"> ج) أكبر من الضغط الأسموزي على المحلول المالح</label><label><input type="radio" name="q50"> د) جوي عادي</label></div></div>
+
+    <div class="section-header">القسم السادس: أسئلة متنوعة (مستوى متقدم)</div>
+
+    <div class="q-box"><div class="q-text">51. أي المواد التالية إلكتروليت قوي؟</div><div class="options"><label><input type="radio" name="q51"> أ) حمض الأسيتيك</label><label><input type="radio" name="q51"> ب) حمض الهيدروكلوريك</label><label><input type="radio" name="q51"> ج) السكر</label><label><input type="radio" name="q51"> د) الكحول</label></div></div>
+    
+    <div class="q-box"><div class="q-text">52. عند تحضير محلول مخفف من حمض الكبريتيك، يجب:</div><div class="options"><label><input type="radio" name="q52"> أ) إضافة الماء للحمض</label><label><input type="radio" name="q52"> ب) إضافة الحمض للماء</label><label><input type="radio" name="q52"> ج) خلطهما بسرعة</label><label><input type="radio" name="q52"> د) تسخين الحمض أولاً</label></div></div>
+
+    <div class="q-box"><div class="q-text">53. أي الأملاح التالية عند إذابتها في الماء تعطي محلولاً يوصل الكهرباء بأعلى درجة (بنفس التركيز)؟</div><div class="options"><label><input type="radio" name="q53"> أ) NaCl</label><label><input type="radio" name="q53"> ب) MgCl₂</label><label><input type="radio" name="q53"> ج) AlCl₃</label><label><input type="radio" name="q53"> د) السكر</label></div></div>
+
+    <div class="q-box"><div class="q-text">54. زيادة مساحة سطح المذاب الصلب تؤدي إلى:</div><div class="options"><label><input type="radio" name="q54"> أ) زيادة ذائبيته</label><label><input type="radio" name="q54"> ب) زيادة سرعة ذوبانه</label><label><input type="radio" name="q54"> ج) تقليل ذائبيته</label><label><input type="radio" name="q54"> د) لا تؤثر</label></div></div>
+
+    <div class="q-box"><div class="q-text">55. المحلول الذي له pH=7 (متعادل) عند 25 درجة مئوية يحتوي على تركيز أيونات H⁺ يساوي:</div><div class="options"><label><input type="radio" name="q55"> أ) 10⁻¹ M</label><label><input type="radio" name="q55"> ب) 10⁻⁷ M</label><label><input type="radio" name="q55"> ج) 10⁻¹⁴ M</label><label><input type="radio" name="q55"> د) 0 M</label></div></div>
+
+    <div class="q-box"><div class="q-text">56. أي من العبارات التالية تصف المحاليل "المثالية"؟</div><div class="options"><label><input type="radio" name="q56"> أ) تتبع قانون هنري في جميع التراكيز</label><label><input type="radio" name="q56"> ب) قوى التجاذب بين المذاب والمذيب تشبه قوى التجاذب في كل منهما منفرداً</label><label><input type="radio" name="q56"> ج) يحدث تغير كبير في الحرارة عند الخلط</label><label><input type="radio" name="q56"> د) حجم المحلول لا يساوي مجموع حجوم المكونات</label></div></div>
+
+    <div class="q-box"><div class="q-text">57. المادة التي تذوب في الماء وتنتج أيونات الهيدرونيوم (H₃O⁺) تسمى:</div><div class="options"><label><input type="radio" name="q57"> أ) قاعدة أرهينيوس</label><label><input type="radio" name="q57"> ب) حمض أرهينيوس</label><label><input type="radio" name="q57"> ج) ملح</label><label><input type="radio" name="q57"> د) كحول</label></div></div>
+
+    <div class="q-box"><div class="q-text">58. درجة غليان محلول السكر 100.5 °C. ما درجة غليان محلول NaCl له نفس التركيز المولالي تقريباً؟</div><div class="options"><label><input type="radio" name="q58"> أ) 100.5 °C</label><label><input type="radio" name="q58"> ب) 101.0 °C</label><label><input type="radio" name="q58"> ج) 100.25 °C</label><label><input type="radio" name="q58"> د) 100.0 °C</label></div></div>
+
+    <div class="q-box"><div class="q-text">59. أي الغازات النبيلة التالية تتوقع أن يكون الأكثر ذائبية في الماء؟</div><div class="options"><label><input type="radio" name="q59"> أ) He (الأخف)</label><label><input type="radio" name="q59"> ب) Ne</label><label><input type="radio" name="q59"> ج) Ar</label><label><input type="radio" name="q59"> د) Xe (الأثقل والأكثر استقطاباً)</label></div></div>
+
+    <div class="q-box"><div class="q-text">60. عند إذابة مادة صلبة في سائل، وكانت (طاقة الشبكة البلورية > طاقة الإماهة)، فإن الذوبان يكون:</div><div class="options"><label><input type="radio" name="q60"> أ) طارداً للحرارة</label><label><input type="radio" name="q60"> ب) ماصاً للحرارة</label><label><input type="radio" name="q60"> ج) سريعاً جداً</label><label><input type="radio" name="q60"> د) مستحيلاً</label></div></div>
+
+    <div class="q-box"><div class="q-text">61. التركيز بالنسبة المئوية بالحجم (v/v) لإيثانول 50 mL في 200 mL ماء (بفرض الحجم الكلي 250):</div><div class="options"><label><input type="radio" name="q61"> أ) 20%</label><label><input type="radio" name="q61"> ب) 25%</label><label><input type="radio" name="q61"> ج) 50%</label><label><input type="radio" name="q61"> د) 40%</label></div></div>
+    <div class="q-box"><div class="q-text">62. وحدة الكسر المولي هي:</div><div class="options"><label><input type="radio" name="q62"> أ) mol</label><label><input type="radio" name="q62"> ب) mol/L</label><label><input type="radio" name="q62"> ج) ليس لها وحدة</label><label><input type="radio" name="q62"> د) %</label></div></div>
+    <div class="q-box"><div class="q-text">63. مجموع الكسور المولية لجميع مكونات المحلول يساوي دائماً:</div><div class="options"><label><input type="radio" name="q63"> أ) 100</label><label><input type="radio" name="q63"> ب) 1</label><label><input type="radio" name="q63"> ج) 0</label><label><input type="radio" name="q63"> د) متغير</label></div></div>
+    <div class="q-box"><div class="q-text">64. المذيب في الهواء الجوي هو:</div><div class="options"><label><input type="radio" name="q64"> أ) الأكسجين</label><label><input type="radio" name="q64"> ب) النيتروجين</label><label><input type="radio" name="q64"> ج) ثاني أكسيد الكربون</label><label><input type="radio" name="q64"> د) بخار الماء</label></div></div>
+    <div class="q-box"><div class="q-text">65. أي العبارات التالية صحيحة عن الماء كمذيب؟</div><div class="options"><label><input type="radio" name="q65"> أ) مذيب غير قطبي</label><label><input type="radio" name="q65"> ب) يذيب الزيوت بسهولة</label><label><input type="radio" name="q65"> ج) جزيئاته منحنية وقطبية</label><label><input type="radio" name="q65"> د) لا يكون روابط هيدروجينية</label></div></div>
+    <div class="q-box"><div class="q-text">66. الحركة البراونية تمنع جسيمات المخلوط الغروي من:</div><div class="options"><label><input type="radio" name="q66"> أ) التحرك</label><label><input type="radio" name="q66"> ب) الترسب</label><label><input type="radio" name="q66"> ج) التشتت</label><label><input type="radio" name="q66"> د) التبخر</label></div></div>
+    <div class="q-box"><div class="q-text">67. "الهباء الجوي" (Aerosol) هو مثال على:</div><div class="options"><label><input type="radio" name="q67"> أ) غروي سائل في غاز أو صلب في غاز</label><label><input type="radio" name="q67"> ب) محلول حقيقي</label><label><input type="radio" name="q67"> ج) معلق مائي</label><label><input type="radio" name="q67"> د) سبيكة</label></div></div>
+    <div class="q-box"><div class="q-text">68. عند إذابة مادة A في الماء وانخفضت درجة الحرارة، فإن ذوبان A:</div><div class="options"><label><input type="radio" name="q68"> أ) طارد للحرارة</label><label><input type="radio" name="q68"> ب) ماص للحرارة</label><label><input type="radio" name="q68"> ج) لا يصاحبه تغير حراري</label><label><input type="radio" name="q68"> د) يتوقف</label></div></div>
+    <div class="q-box"><div class="q-text">69. أي التالي يمثل محلولاً لغاز في صلب؟</div><div class="options"><label><input type="radio" name="q69"> أ) المشروبات الغازية</label><label><input type="radio" name="q69"> ب) الهيدروجين في البالاديوم</label><label><input type="radio" name="q69"> ج) الهواء</label><label><input type="radio" name="q69"> د) النحاس في الذهب</label></div></div>
+    <div class="q-box"><div class="q-text">70. للتخلص من بقعة دهنية على الملابس، يفضل استخدام:</div><div class="options"><label><input type="radio" name="q70"> أ) الماء البارد</label><label><input type="radio" name="q70"> ب) الماء الساخن فقط</label><label><input type="radio" name="q70"> ج) مذيب عضوي (غير قطبي)</label><label><input type="radio" name="q70"> د) محلول ملحي</label></div></div>
+    
+    <div class="q-box"><div class="q-text">71. انخفاض الضغط البخاري لمحلول الماء المالح يرجع إلى:</div><div class="options"><label><input type="radio" name="q71"> أ) شغل أيونات الملح لجزء من السطح</label><label><input type="radio" name="q71"> ب) قوى التجاذب بين المذيب والمذاب</label><label><input type="radio" name="q71"> ج) (أ) و (ب) معاً</label><label><input type="radio" name="q71"> د) زيادة طاقة الجزيئات</label></div></div>
+    <div class="q-box"><div class="q-text">72. إذا كان Kf للبنزين 5.12، وللماء 1.86، فإن 1 m من مذاب في البنزين ستنخفض درجة تجمده:</div><div class="options"><label><input type="radio" name="q72"> أ) أكثر من الماء</label><label><input type="radio" name="q72"> ب) أقل من الماء</label><label><input type="radio" name="q72"> ج) بنفس المقدار</label><label><input type="radio" name="q72"> د) لا يمكن المقارنة</label></div></div>
+    <div class="q-box"><div class="q-text">73. أي المركبات التالية يعتبر "إلكتروليت ضعيف"؟</div><div class="options"><label><input type="radio" name="q73"> أ) HCl</label><label><input type="radio" name="q73"> ب) CH₃COOH (حمض الأسيتيك)</label><label><input type="radio" name="q73"> ج) NaCl</label><label><input type="radio" name="q73"> د) NaOH</label></div></div>
+    <div class="q-box"><div class="q-text">74. قيمة i لمركب Mg₃(PO₄)₂ بافتراض التفكك التام:</div><div class="options"><label><input type="radio" name="q74"> أ) 2</label><label><input type="radio" name="q74"> ب) 3</label><label><input type="radio" name="q74"> ج) 4</label><label><input type="radio" name="q74"> د) 5</label></div></div>
+    <div class="q-box"><div class="q-text">75. تركيز المحلول الملحي "الفسيولوجي" (Isotonic) للحقن الوريدي هو تقريباً:</div><div class="options"><label><input type="radio" name="q75"> أ) 0.9% NaCl</label><label><input type="radio" name="q75"> ب) 5% NaCl</label><label><input type="radio" name="q75"> ج) 10% NaCl</label><label><input type="radio" name="q75"> د) 0.1% NaCl</label></div></div>
+    <div class="q-box"><div class="q-text">76. المادة التي تستخدم لصهر الجليد على الطائرات هي عادة:</div><div class="options"><label><input type="radio" name="q76"> أ) ملح الطعام</label><label><input type="radio" name="q76"> ب) جلايكول الإيثيلين أو البروبيلين</label><label><input type="radio" name="q76"> ج) الرمل</label><label><input type="radio" name="q76"> د) السكر</label></div></div>
+    <div class="q-box"><div class="q-text">77. إذا كان محلول مائي يغلي عند 100.52 °C، فإنه يتجمد عند (تقريباً):</div><div class="options"><label><input type="radio" name="q77"> أ) -0.52 °C</label><label><input type="radio" name="q77"> ب) -1.86 °C</label><label><input type="radio" name="q77"> ج) -0.186 °C</label><label><input type="radio" name="q77"> د) -100 °C</label></div></div>
+    <div class="q-box"><div class="q-text">78. أي من العبارات التالية تصف "تأثير تندال" بشكل صحيح؟</div><div class="options"><label><input type="radio" name="q78"> أ) تشتت الضوء بواسطة الجسيمات العالقة</label><label><input type="radio" name="q78"> ب) امتصاص الضوء</label><label><input type="radio" name="q78"> ج) انكسار الضوء</label><label><input type="radio" name="q78"> د) انعكاس الضوء كلياً</label></div></div>
+    <div class="q-box"><div class="q-text">79. في صناعة الآيس كريم، يضاف الملح للثلج المحيط بالوعاء لـ:</div><div class="options"><label><input type="radio" name="q79"> أ) خفض درجة حرارة الخليط لأقل من صفر</label><label><input type="radio" name="q79"> ب) رفع درجة الحرارة</label><label><input type="radio" name="q79"> ج) إضافة نكهة</label><label><input type="radio" name="q79"> د) منع الانصهار</label></div></div>
+    <div class="q-box"><div class="q-text">80. المولارية تتغير بتغير درجة الحرارة لأن:</div><div class="options"><label><input type="radio" name="q80"> أ) الكتلة تتغير بالحرارة</label><label><input type="radio" name="q80"> ب) الحجم يتمدد أو يتقلص بالحرارة</label><label><input type="radio" name="q80"> ج) عدد المولات يتغير</label><label><input type="radio" name="q80"> د) المذاب يتبخر</label></div></div>
+
+    <div class="q-box"><div class="q-text">81. أي الغازات التالية يكون محلولاً حمضياً عند ذوبانه في الماء؟</div><div class="options"><label><input type="radio" name="q81"> أ) NH₃</label><label><input type="radio" name="q81"> ب) CO₂</label><label><input type="radio" name="q81"> ج) N₂</label><label><input type="radio" name="q81"> د) CH₄</label></div></div>
+    <div class="q-box"><div class="q-text">82. ذائبية المواد الصلبة تقاس عادة بـ:</div><div class="options"><label><input type="radio" name="q82"> أ) جرام مذاب / 100 جرام مذيب</label><label><input type="radio" name="q82"> ب) جرام مذاب / لتر محلول</label><label><input type="radio" name="q82"> ج) مول / لتر</label><label><input type="radio" name="q82"> د) جرام / جرام</label></div></div>
+    <div class="q-box"><div class="q-text">83. في المحاليل المخففة جداً، تكون المولارية والمولالية:</div><div class="options"><label><input type="radio" name="q83"> أ) متباعدتين جداً</label><label><input type="radio" name="q83"> ب) متساويتين تقريباً (في الماء)</label><label><input type="radio" name="q83"> ج) لا علاقة بينهما</label><label><input type="radio" name="q83"> د) المولالية دائماً ضعف المولارية</label></div></div>
+    <div class="q-box"><div class="q-text">84. عند ذوبان CaCl₂ في الماء، فإن عدد مولات الأيونات الناتجة من 1 مول هو:</div><div class="options"><label><input type="radio" name="q84"> أ) 1</label><label><input type="radio" name="q84"> ب) 2</label><label><input type="radio" name="q84"> ج) 3</label><label><input type="radio" name="q84"> د) 4</label></div></div>
+    <div class="q-box"><div class="q-text">85. السبيكة التي تتكون من الزئبق (سائل) مع معدن آخر تسمى:</div><div class="options"><label><input type="radio" name="q85"> أ) برونز</label><label><input type="radio" name="q85"> ب) فولاذ</label><label><input type="radio" name="q85"> ج) مملغم</label><label><input type="radio" name="q85"> د) نحاس أصفر</label></div></div>
+    <div class="q-box"><div class="q-text">86. "المايونيز" مثال على:</div><div class="options"><label><input type="radio" name="q86"> أ) محلول حقيقي</label><label><input type="radio" name="q86"> ب) مستحلب (غروي سائل في سائل)</label><label><input type="radio" name="q86"> ج) معلق صلب</label><label><input type="radio" name="q86"> د) رغوة</label></div></div>
+    <div class="q-box"><div class="q-text">87. أي من التالي يعتبر مذيباً "عضوياً"؟</div><div class="options"><label><input type="radio" name="q87"> أ) الماء</label><label><input type="radio" name="q87"> ب) الأسيتون</label><label><input type="radio" name="q87"> ج) حمض الكبريتيك</label><label><input type="radio" name="q87"> د) الأمونيا السائلة</label></div></div>
+    <div class="q-box"><div class="q-text">88. عند إذابة غاز HCl في الماء يتكون محلول يوصل الكهرباء لأنه:</div><div class="options"><label><input type="radio" name="q88"> أ) يتأين كلياً</label><label><input type="radio" name="q88"> ب) لا يتأين</label><label><input type="radio" name="q88"> ج) يكون راسباً</label><label><input type="radio" name="q88"> د) يكون روابط تساهمية فقط</label></div></div>
+    <div class="q-box"><div class="q-text">89. التشبع هو حالة اتزان ديناميكي بين:</div><div class="options"><label><input type="radio" name="q89"> أ) التبخر والتكثف</label><label><input type="radio" name="q89"> ب) الذوبان والتبلور</label><label><input type="radio" name="q89"> ج) الانصهار والتجمد</label><label><input type="radio" name="q89"> د) التأين والتعادل</label></div></div>
+    <div class="q-box"><div class="q-text">90. الغاز الذي له رائحة نفاذة ويذوب بشراهة في الماء هو:</div><div class="options"><label><input type="radio" name="q90"> أ) O₂</label><label><input type="radio" name="q90"> ب) N₂</label><label><input type="radio" name="q90"> ج) NH₃ (الأمونيا)</label><label><input type="radio" name="q90"> د) H₂</label></div></div>
+    
+    <div class="q-box"><div class="q-text">91. عند حساب الكتلة المولية من الخصائص الجامعة، يفضل استخدام مذيب له:</div><div class="options"><label><input type="radio" name="q91"> أ) ثابت غليان/تجمد كبير</label><label><input type="radio" name="q91"> ب) ثابت غليان/تجمد صغير</label><label><input type="radio" name="q91"> ج) كثافة عالية</label><label><input type="radio" name="q91"> د) تطايرية عالية</label></div></div>
+    <div class="q-box"><div class="q-text">92. النسبة المئوية بالكتلة لمحلول يحوي 20g ملح و 180g ماء هي:</div><div class="options"><label><input type="radio" name="q92"> أ) 10%</label><label><input type="radio" name="q92"> ب) 11.1%</label><label><input type="radio" name="q92"> ج) 20%</label><label><input type="radio" name="q92"> د) 90%</label></div></div>
+    <div class="q-box"><div class="q-text">93. أي المحاليل التالية له أعلى ضغط أسموزي (نفس التركيز M)؟</div><div class="options"><label><input type="radio" name="q93"> أ) جلوكوز</label><label><input type="radio" name="q93"> ب) NaCl</label><label><input type="radio" name="q93"> ج) Na₂SO₄</label><label><input type="radio" name="q93"> د) Al₂(SO₄)₃ (يعطي 5 أيونات)</label></div></div>
+    <div class="q-box"><div class="q-text">94. ظاهرة "الخاصية الشعرية" لا تعتبر من الخصائص الجامعة، بل تعتمد على:</div><div class="options"><label><input type="radio" name="q94"> أ) عدد الجسيمات</label><label><input type="radio" name="q94"> ب) قوى التلاصق والتماسك</label><label><input type="radio" name="q94"> ج) الكتلة المولية</label><label><input type="radio" name="q94"> د) درجة الحرارة</label></div></div>
+    <div class="q-box"><div class="q-text">95. يقل الضغط البخاري للماء عند إضافة السكر إليه بسبب:</div><div class="options"><label><input type="radio" name="q95"> أ) زيادة الطاقة الحركية للماء</label><label><input type="radio" name="q95"> ب) نقص عدد جزيئات الماء على السطح وقوى التجاذب</label><label><input type="radio" name="q95"> ج) تفكك السكر</label><label><input type="radio" name="q95"> د) زيادة حجم المحلول</label></div></div>
+    <div class="q-box"><div class="q-text">96. أي التالي مثال على محلول صلب في صلب؟</div><div class="options"><label><input type="radio" name="q96"> أ) الهواء</label><label><input type="radio" name="q96"> ب) السبائك (مثل النحاس الأصفر)</label><label><input type="radio" name="q96"> ج) ماء البحر</label><label><input type="radio" name="q96"> د) المشروبات الغازية</label></div></div>
+    <div class="q-box"><div class="q-text">97. عند تخفيف محلول مركز، فإن عدد مولات المذاب:</div><div class="options"><label><input type="radio" name="q97"> أ) يزداد</label><label><input type="radio" name="q97"> ب) يقل</label><label><input type="radio" name="q97"> ج) يبقى ثابتاً</label><label><input type="radio" name="q97"> د) يصبح صفراً</label></div></div>
+    <div class="q-box"><div class="q-text">98. المادة التي تذوب في الماء وتعطي أيونات H⁺ هي:</div><div class="options"><label><input type="radio" name="q98"> أ) الحمض</label><label><input type="radio" name="q98"> ب) القاعدة</label><label><input type="radio" name="q98"> ج) الملح المتعادل</label><label><input type="radio" name="q98"> د) السكر</label></div></div>
+    <div class="q-box"><div class="q-text">99. أي من التالي لا يذوب في الماء؟</div><div class="options"><label><input type="radio" name="q99"> أ) AgNO₃</label><label><input type="radio" name="q99"> ب) BaSO₄ (راسب أبيض)</label><label><input type="radio" name="q99"> ج) Na₂CO₃</label><label><input type="radio" name="q99"> د) KCl</label></div></div>
+    <div class="q-box"><div class="q-text">100. عند تساوي معدل الذوبان مع معدل التبلور، يكون المحلول:</div><div class="options"><label><input type="radio" name="q100"> أ) غير مشبع</label><label><input type="radio" name="q100"> ب) مشبعاً</label><label><input type="radio" name="q100"> ج) مخففاً جداً</label><label><input type="radio" name="q100"> د) فوق مشبع</label></div></div>
+
+    <button class="show-btn" onclick="showResults()">عرض الإجابات الصحيحة</button>
+
+    <div id="results">
+        <h3>مفتاح الإجابة النموذجية:</h3>
+        <p>قم بمقارنة إجاباتك مع القائمة التالية:</p>
+        <div style="column-count: 4;">
+            <div class="key-item">1. ج</div><div class="key-item">2. ب</div><div class="key-item">3. ب</div><div class="key-item">4. ج</div>
+            <div class="key-item">5. ج</div><div class="key-item">6. أ</div><div class="key-item">7. ب</div><div class="key-item">8. ج</div>
+            <div class="key-item">9. ج</div><div class="key-item">10. ج</div><div class="key-item">11. ج</div><div class="key-item">12. ج</div>
+            <div class="key-item">13. ب</div><div class="key-item">14. ب</div><div class="key-item">15. د</div><div class="key-item">16. أ</div>
+            <div class="key-item">17. ب</div><div class="key-item">18. ب</div><div class="key-item">19. ج</div><div class="key-item">20. أ</div>
+            <div class="key-item">21. ج</div><div class="key-item">22. ب</div><div class="key-item">23. ب</div><div class="key-item">24. أ</div>
+            <div class="key-item">25. ج</div><div class="key-item">26. ب</div><div class="key-item">27. ب</div><div class="key-item">28. ج</div>
+            <div class="key-item">29. ب</div><div class="key-item">30. ب</div><div class="key-item">31. ب</div><div class="key-item">32. ب</div>
+            <div class="key-item">33. د</div><div class="key-item">34. ب</div><div class="key-item">35. ب</div><div class="key-item">36. أ</div>
+            <div class="key-item">37. د</div><div class="key-item">38. ب</div><div class="key-item">39. ج</div><div class="key-item">40. ب</div>
+            <div class="key-item">41. ب</div><div class="key-item">42. ب</div><div class="key-item">43. ب</div><div class="key-item">44. أ</div>
+            <div class="key-item">45. ب</div><div class="key-item">46. ج</div><div class="key-item">47. ب</div><div class="key-item">48. ج</div>
+            <div class="key-item">49. ج</div><div class="key-item">50. ج</div><div class="key-item">51. ب</div><div class="key-item">52. ب</div>
+            <div class="key-item">53. ج</div><div class="key-item">54. ب</div><div class="key-item">55. ب</div><div class="key-item">56. ب</div>
+            <div class="key-item">57. ب</div><div class="key-item">58. ب</div><div class="key-item">59. د</div><div class="key-item">60. ب</div>
+            <div class="key-item">61. أ</div><div class="key-item">62. ج</div><div class="key-item">63. ب</div><div class="key-item">64. ب</div>
+            <div class="key-item">65. ج</div><div class="key-item">66. ب</div><div class="key-item">67. أ</div><div class="key-item">68. ب</div>
+            <div class="key-item">69. ب</div><div class="key-item">70. ج</div><div class="key-item">71. ج</div><div class="key-item">72. أ</div>
+            <div class="key-item">73. ب</div><div class="key-item">74. د</div><div class="key-item">75. أ</div><div class="key-item">76. ب</div>
+            <div class="key-item">77. ب</div><div class="key-item">78. أ</div><div class="key-item">79. أ</div><div class="key-item">80. ب</div>
+            <div class="key-item">81. ب</div><div class="key-item">82. أ</div><div class="key-item">83. ب</div><div class="key-item">84. ج</div>
+            <div class="key-item">85. ج</div><div class="key-item">86. ب</div><div class="key-item">87. ب</div><div class="key-item">88. أ</div>
+            <div class="key-item">89. ب</div><div class="key-item">90. ج</div><div class="key-item">91. أ</div><div class="key-item">92. أ</div>
+            <div class="key-item">93. د</div><div class="key-item">94. ب</div><div class="key-item">95. ب</div><div class="key-item">96. ب</div>
+            <div class="key-item">97. ج</div><div class="key-item">98. أ</div><div class="key-item">99. ب</div><div class="key-item">100. ب</div>
         </div>
-
-    <div class="controls">
-        <button onclick="calculateScore()">تسليم الإجابة وعرض النتيجة</button>
     </div>
-
-    <div id="result" class="result-box"></div>
 </div>
 
 <script>
-    // مصفوفة الأسئلة (100 سؤال)
-    const questions = [
-        // --- أعداد التأكسد والمفاهيم الأساسية ---
-        { q: "ما هو عدد تأكسد الكروم في المركب <span class='chem-formula'>K₂Cr₂O₇</span>؟", options: ["+3", "+5", "+6", "+7"], answer: 2 },
-        { q: "في التفاعل التالي: <span class='chem-formula'>Zn + Cu²⁺ → Zn²⁺ + Cu</span>، العامل المختزل هو:", options: ["Zn", "Cu²⁺", "Zn²⁺", "Cu"], answer: 0 },
-        { q: "أي من التحولات التالية يحتاج إلى عامل مؤكسد؟", options: ["<span class='chem-formula'>MnO₄⁻ → Mn²⁺</span>", "<span class='chem-formula'>SO₄²⁻ → S</span>", "<span class='chem-formula'>Cr³⁺ → Cr₂O₇²⁻</span>", "<span class='chem-formula'>Cl₂ → 2Cl⁻</span>"], answer: 2 },
-        { q: "عدد تأكسد النيتروجين في أيون الأمونيوم <span class='chem-formula'>NH₄⁺</span> هو:", options: ["-3", "+3", "-4", "+1"], answer: 0 },
-        { q: "أحد التفاعلات التالية لا يمثل تفاعل تأكسد واختزال:", options: ["احتراق المغنيسيوم", "تفاعل الإحلال الأحادي", "تفاعل التعادل (حمض وقاعدة)", "تفاعل تكوين الصدأ"], answer: 2 },
-        { q: "مقدار التغير في عدد تأكسد الكربون عند تحول <span class='chem-formula'>CH₄</span> إلى <span class='chem-formula'>CO₂</span> هو:", options: ["4", "6", "8", "2"], answer: 2 },
-        { q: "أي المواد التالية تسلك كعامل مختزل فقط؟", options: ["<span class='chem-formula'>HNO₂</span>", "<span class='chem-formula'>H₂O₂</span>", "<span class='chem-formula'>K</span>", "<span class='chem-formula'>Fe²⁺</span>"], answer: 2 },
-        { q: "عندما يسلك <span class='chem-formula'>H₂O₂</span> كعامل مختزل، فإنه يتحول إلى:", options: ["<span class='chem-formula'>H₂O</span>", "<span class='chem-formula'>O₂</span>", "<span class='chem-formula'>OH⁻</span>", "<span class='chem-formula'>H₂</span>"], answer: 1 },
-        { q: "عدد تأكسد الكبريت في أيون الثيوكبريتات <span class='chem-formula'>S₂O₃²⁻</span> (كمتوسط) هو:", options: ["+2", "+4", "+6", "+2.5"], answer: 0 },
-        { q: "الذرة التي تمتلك أعلى عدد تأكسد في المركبات التالية هي:", options: ["Cl في <span class='chem-formula'>HClO₄</span>", "Mn في <span class='chem-formula'>KMnO₄</span>", "S في <span class='chem-formula'>H₂SO₄</span>", "N في <span class='chem-formula'>HNO₃</span>"], answer: 0 }, // Cl=+7, Mn=+7, wait Mn is +7 and Cl is +7. Let's check phrasing. Both are +7. Let's change option A to ClO3- (+5). Corrected below.
-        // Re-doing Q10 to avoid ambiguity
-        { q: "المركب الذي يكون فيه عدد تأكسد الهيدروجين (-1) هو:", options: ["<span class='chem-formula'>H₂O</span>", "<span class='chem-formula'>HCl</span>", "<span class='chem-formula'>CaH₂</span>", "<span class='chem-formula'>CH₄</span>"], answer: 2 },
-
-        // --- موازنة المعادلات (وسط حمضي وقاعدي) ---
-        { q: "عند موازنة نصف التفاعل: <span class='chem-formula'>NO₃⁻ → NH₄⁺</span> في وسط حمضي، فإن عدد جزيئات الماء المضافة هو:", options: ["3 جزيئات جهة النواتج", "3 جزيئات جهة المتفاعلات", "4 جزيئات جهة المتفاعلات", "4 جزيئات جهة النواتج"], answer: 0 },
-        { q: "في المعادلة الموزونة لنصف التفاعل: <span class='chem-formula'>Cr₂O₇²⁻ → 2Cr³⁺</span> في وسط حمضي، عدد الإلكترونات المكتسبة هو:", options: ["3e⁻", "6e⁻", "2e⁻", "12e⁻"], answer: 1 },
-        { q: "عدد مولات <span class='chem-formula'>H⁺</span> اللازمة لموازنة نصف التفاعل <span class='chem-formula'>MnO₄⁻ → MnO₂</span> في وسط حمضي هو:", options: ["2", "4", "8", "3"], answer: 1 },
-        { q: "عند موازنة المعادلة <span class='chem-formula'>Cl₂ → Cl⁻ + ClO₃⁻</span> في وسط قاعدي (تفاعل تأكسد واختزال ذاتي)، فإن معامل الماء <span class='chem-formula'>H₂O</span> هو:", options: ["3", "6", "1", "2"], answer: 0 },
-        { q: "عدد الإلكترونات المفقودة في نصف تفاعل التأكسد لـ <span class='chem-formula'>C₂O₄²⁻ → CO₂</span> هو:", options: ["1", "2", "3", "4"], answer: 1 },
-        { q: "لموازنة الأكسجين في الوسط الحمضي، نضيف:", options: ["<span class='chem-formula'>OH⁻</span>", "<span class='chem-formula'>H⁺</span>", "<span class='chem-formula'>H₂O</span>", "<span class='chem-formula'>O₂</span>"], answer: 2 },
-        { q: "في الوسط القاعدي، لموازنة 4 أيونات <span class='chem-formula'>H⁺</span>، نضيف للطرفين:", options: ["4 <span class='chem-formula'>H₂O</span>", "4 <span class='chem-formula'>OH⁻</span>", "2 <span class='chem-formula'>OH⁻</span>", "4 <span class='chem-formula'>H⁺</span>"], answer: 1 },
-        { q: "أي المعادلات النصفية الآتية موزونة (شحنة وكتلة)؟", options: ["<span class='chem-formula'>Fe²⁺ → Fe³⁺ + e⁻</span>", "<span class='chem-formula'>Cl₂ + 2e⁻ → Cl⁻</span>", "<span class='chem-formula'>Na → Na⁺ + 2e⁻</span>", "<span class='chem-formula'>O₂ + 4H⁺ + 4e⁻ → 2H₂O</span>"], answer: 0 },
-        { q: "عدد مولات الإلكترونات المنتقلة عند موازنة التفاعل الكلي: <span class='chem-formula'>2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu</span> هو:", options: ["2", "3", "6", "9"], answer: 2 },
-        { q: "عند موازنة نصف التفاعل <span class='chem-formula'>IO₃⁻ → I₂</span> في وسط حمضي، فإن عدد الإلكترونات المضافة هو:", options: ["5", "10", "12", "6"], answer: 1 },
-
-        // --- الخلايا الغلفانية وجهود الاختزال ---
-        { q: "في الخلية الغلفانية، القطب الذي تحدث عنده عملية التأكسد يسمى:", options: ["المصعد وشحنته موجبة", "المصعد وشحنته سالبة", "المهبط وشحنته موجبة", "المهبط وشحنته سالبة"], answer: 1 },
-        { q: "وظيفة القنطرة الملحية في الخلية الغلفانية هي:", options: ["نقل الإلكترونات", "إكمال الدارة الكهربائية ومعادلة الشحنات", "توفير سطح للتفاعل", "منع حدوث التفاعل"], answer: 1 },
-        { q: "تتحرك الأيونات السالبة في القنطرة الملحية نحو:", options: ["وعاء المصعد", "وعاء المهبط", "السلك الخارجي", "تبقى ثابتة"], answer: 0 },
-        { q: "إذا كان جهد الاختزال المعياري لـ <span class='chem-formula'>Zn (-0.76 V)</span> ولـ <span class='chem-formula'>Cu (+0.34 V)</span>، فإن جهد الخلية المعياري <span class='chem-formula'>E°cell</span> هو:", options: ["+0.42 V", "-0.42 V", "+1.10 V", "-1.10 V"], answer: 2 },
-        { q: "أي القيم التالية لجهد الخلية المعياري تشير إلى تفاعل تلقائي؟", options: ["-1.5 V", "0.0 V", "+0.8 V", "-0.34 V"], answer: 2 },
-        { q: "قطب الهيدروجين المعياري يستخدم كقطب مرجعي لأن جهد اختزاله يساوي:", options: ["1.0 V", "0.0 V", "-1.0 V", "0.5 V"], answer: 1 },
-        { q: "في خلية (Ni-Ag) الغلفانية، إذا علمت أن Ag هو المهبط، فإن:", options: ["كتلة قطب Ag تقل", "تركيز أيونات Ni²⁺ يزداد", "الإلكترونات تنتقل من Ag إلى Ni", "يحدث اختزال لقطب Ni"], answer: 1 },
-        { q: "كلما زادت قيمة جهد الاختزال المعياري للقطب، زادت:", options: ["ميله للتأكسد", "قوته كعامل مختزل", "ميله للاختزال", "نشاطه الكيميائي كفلز"], answer: 2 },
-        { q: "أقوى عامل مؤكسد في جدول جهود الاختزال المعيارية هو العنصر الذي يمتلك:", options: ["أقل جهد اختزال", "أعلى جهد اختزال", "أعلى جهد تأكسد", "صفر جهد"], answer: 1 },
-        { q: "أقوى عامل مختزل في جدول جهود الاختزال المعيارية هو:", options: ["أعلى قيمة موجبة", "أقل قيمة سالبة (أكثرها سالبية)", "الهيدروجين", "الفلور"], answer: 1 },
-        
-        // --- تطبيقات سلسلة النشاط الكيميائي ---
-        { q: "إذا كان <span class='chem-formula'>E°(Mg²⁺/Mg) = -2.37 V</span> و <span class='chem-formula'>E°(Fe²⁺/Fe) = -0.44 V</span>، فإن:", options: ["Fe يختزل Mg²⁺", "Mg يختزل Fe²⁺", "لا يحدث تفاعل تلقائي", "Mg عامل مؤكسد أقوى"], answer: 1 },
-        { q: "الفلز الذي يستطيع تحرير غاز الهيدروجين من الأحماض المخففة يجب أن يكون جهد اختزاله:", options: ["موجباً", "سالباً", "صفراً", "أكبر من +1.0 V"], answer: 1 },
-        { q: "هل يمكن حفظ محلول كبريتات النحاس <span class='chem-formula'>CuSO₄</span> في وعاء من الخارصين <span class='chem-formula'>Zn</span>؟ (علمًا أن جهد اختزال Zn أقل من Cu)", options: ["نعم، لا يحدث تفاعل", "لا، يحدث تفاعل تلقائي", "نعم، لأن الخارصين أقل نشاطاً", "يعتمد على درجة الحرارة"], answer: 1 },
-        { q: "أي الفلزات التالية هو الأنسب لحماية الحديد من الصدأ (الحماية المهبطية)؟", options: ["النحاس (Cu)", "الفضة (Ag)", "المغنيسيوم (Mg)", "الذهب (Au)"], answer: 2 },
-        { q: "في الخلية الغلفانية، تزداد كتلة:", options: ["المصعد", "المهبط", "كلا القطبين", "لا تتغير الكتلة"], answer: 1 },
-        { q: "العلاقة بين طاقة وضع غيبس الحرة <span class='chem-formula'>ΔG°</span> وجهد الخلية <span class='chem-formula'>E°</span> هي:", options: ["طردية (إشارة متشابهة)", "عكسية الإشارة (<span class='chem-formula'>ΔG° = -nFE°</span>)", "لا توجد علاقة", "تعتمد على التركيز"], answer: 1 },
-        { q: "عند مضاعفة معاملات معادلة نصف التفاعل، فإن قيمة جهد الاختزال المعياري <span class='chem-formula'>E°</span>:", options: ["تتضاعف", "تقل للنصف", "تبقى ثابتة", "تصبح سالبة"], answer: 2 },
-        { q: "الرمز الاصطلاحي للخلية التي يحدث فيها التفاعل <span class='chem-formula'>Zn + Cu²⁺ → Zn²⁺ + Cu</span> هو:", options: ["<span class='chem-formula'>Cu | Cu²⁺ || Zn²⁺ | Zn</span>", "<span class='chem-formula'>Zn | Zn²⁺ || Cu²⁺ | Cu</span>", "<span class='chem-formula'>Zn²⁺ | Zn || Cu | Cu²⁺</span>", "<span class='chem-formula'>Zn | Cu²⁺ || Zn²⁺ | Cu</span>"], answer: 1 },
-        { q: "العامل المؤكسد الأقوى بين <span class='chem-formula'>F₂ (+2.87V)</span>, <span class='chem-formula'>Cl₂ (+1.36V)</span>, <span class='chem-formula'>Br₂ (+1.07V)</span> هو:", options: ["<span class='chem-formula'>F₂</span>", "<span class='chem-formula'>Cl₂</span>", "<span class='chem-formula'>Br₂</span>", "<span class='chem-formula'>F⁻</span>"], answer: 0 },
-        { q: "العنصر الذي لا يذوب في حمض <span class='chem-formula'>HCl</span> هو (علماً بأن جهد اختزال الهيدروجين 0.00V):", options: ["<span class='chem-formula'>Zn (-0.76V)</span>", "<span class='chem-formula'>Mg (-2.37V)</span>", "<span class='chem-formula'>Cu (+0.34V)</span>", "<span class='chem-formula'>Fe (-0.44V)</span>"], answer: 2 },
-
-        // --- التحليل الكهربائي (Electrolysis) ---
-        { q: "في خلايا التحليل الكهربائي، إشارة المصعد تكون:", options: ["سالبة وتحدث عنده أكسدة", "موجبة وتحدث عنده أكسدة", "سالبة وتحدث عنده اختزال", "موجبة وتحدث عنده اختزال"], answer: 1 },
-        { q: "تحول الطاقة في خلايا التحليل الكهربائي هو من:", options: ["كيميائية إلى كهربائية", "كهربائية إلى كيميائية", "حرارية إلى كيميائية", "ضوئية إلى كهربائية"], answer: 1 },
-        { q: "عند التحليل الكهربائي لمصهور كلوريد الصوديوم <span class='chem-formula'>NaCl</span>، الناتج عند المهبط هو:", options: ["غاز الكلور", "غاز الهيدروجين", "فلز الصوديوم", "غاز الأكسجين"], answer: 2 },
-        { q: "عند التحليل الكهربائي لمحلول <span class='chem-formula'>NaCl</span> المخفف، يتكون عند المهبط:", options: ["فلز الصوديوم", "غاز الهيدروجين", "غاز الكلور", "غاز الأكسجين"], answer: 1 },
-        { q: "عند التحليل الكهربائي لمحلول <span class='chem-formula'>CuBr₂</span> باستخدام أقطاب غرافيت، يتكون عند المصعد:", options: ["نحاس", "هيدروجين", "بروم (سائل/غاز)", "أكسجين"], answer: 2 },
-        { q: "في التحليل الكهربائي للماء المحمض، الغاز المتصاعد عند المصعد هو:", options: ["الهيدروجين", "الأكسجين", "النيتروجين", "بخار الماء"], answer: 1 },
-        { q: "لحماية ملعقة من الحديد بطبقة من الفضة بالطلاء الكهربائي، يجب أن تكون الملعقة:", options: ["المصعد", "المهبط", "الإلكتروليت", "القنطرة الملحية"], answer: 1 },
-        { q: "المادة المستخدمة كمصعد في عملية الطلاء بالفضة يجب أن تكون:", options: ["الحديد", "الغرافيت", "الفضة النقية", "البلاتين"], answer: 2 },
-        { q: "كمية الكهرباء اللازمة لترسيب مول واحد من الفضة <span class='chem-formula'>Ag⁺</span> هي:", options: ["1 فاراداي", "2 فاراداي", "3 فاراداي", "96500 كولوم × 2"], answer: 0 },
-        { q: "قانون فاراداي الأول ينص على أن كتلة المادة المترسبة تتناسب طردياً مع:", options: ["الزمن فقط", "التيار فقط", "كمية الشحنة الكهربائية المارة", "الكتلة المولية"], answer: 2 },
-
-        // --- أسئلة متقدمة ومفاهيمية (Medium to Hard) ---
-        { q: "إذا رتبت العناصر A, B, C حسب قوتها كعوامل مختزلة: A > B > C، فإن التفاعل الذي يحدث تلقائياً هو:", options: ["<span class='chem-formula'>C + A⁺ → C⁺ + A</span>", "<span class='chem-formula'>B + A⁺ → B⁺ + A</span>", "<span class='chem-formula'>A + B⁺ → A⁺ + B</span>", "<span class='chem-formula'>C + B⁺ → C⁺ + B</span>"], answer: 2 },
-        { q: "جهد الخلية المعياري لخلية تتكون من قطبي الهيدروجين والنحاس (<span class='chem-formula'>+0.34 V</span>) هو:", options: ["0.34 V", "-0.34 V", "0.0 V", "0.68 V"], answer: 0 },
-        { q: "أي العوامل التالية يؤثر في قيمة جهد القطب؟", options: ["حجم القطب", "مساحة سطح القطب", "تركيز المحلول ودرجة الحرارة", "كمية المحلول"], answer: 2 },
-        { q: "عند التحليل الكهربائي لمحلول <span class='chem-formula'>KI</span>، يتلون المحلول عند المصعد باللون:", options: ["الأزرق", "البني (اليود)", "الوردي", "عديم اللون"], answer: 1 },
-        { q: "أي الأيونات التالية أسهل اختزالاً؟", options: ["<span class='chem-formula'>Li⁺ (-3.04V)</span>", "<span class='chem-formula'>Zn²⁺ (-0.76V)</span>", "<span class='chem-formula'>Ag⁺ (+0.80V)</span>", "<span class='chem-formula'>Cu²⁺ (+0.34V)</span>"], answer: 2 },
-        { q: "في بطارية الرصاص الحمضية (مركم الرصاص)، المصعد هو:", options: ["<span class='chem-formula'>PbO₂</span>", "<span class='chem-formula'>Pb</span>", "<span class='chem-formula'>H₂SO₄</span>", "<span class='chem-formula'>PbSO₄</span>"], answer: 1 },
-        { q: "عند شحن البطارية الثانوية (مثل بطارية الهاتف)، تعمل الخلية كـ:", options: ["خلية غلفانية", "خلية تحليل كهربائي", "خلية وقود", "خلية شمسية"], answer: 1 },
-        { q: "الفلز الذي يستخلص بالتحليل الكهربائي لمصهوره هو:", options: ["النحاس", "الفضة", "الألمنيوم", "الذهب"], answer: 2 },
-        { q: "كتلة النحاس المترسبة عند مرور تيار 10 أمبير لمدة 965 ثانية في محلول <span class='chem-formula'>Cu²⁺</span> (الكتلة المولية 63.5):", options: ["6.35 g", "3.175 g", "63.5 g", "1.58 g"], answer: 1 }, // Q = 10*965 = 9650 C = 0.1 F. Moles e = 0.1. Moles Cu = 0.1/2 = 0.05. Mass = 0.05 * 63.5 = 3.175
-        { q: "أي العبارات التالية صحيحة بخصوص خلية الوقود؟", options: ["تستهلك وتنفد", "تخزن الطاقة بداخلها", "تزود بالوقود باستمرار ولا تنفد", "تستخدم الرصاص كقطب"], answer: 2 },
-
-        // --- المزيد من الأسئلة لضمان الشمولية ---
-        { q: "ما هو التأكسد؟", options: ["كسب إلكترونات", "فقد إلكترونات", "كسب بروتونات", "فقد أكسجين"], answer: 1 },
-        { q: "ما هو الاختزال؟", options: ["فقد إلكترونات", "زيادة في عدد التأكسد", "كسب إلكترونات", "فقد هيدروجين"], answer: 2 },
-        { q: "في التفاعل <span class='chem-formula'>2Na + Cl₂ → 2NaCl</span>، الذرة التي تأكسدت هي:", options: ["Na", "Cl", "NaCl", "لا يوجد"], answer: 0 },
-        { q: "عدد تأكسد الأكسجين في مركب <span class='chem-formula'>OF₂</span> هو:", options: ["-2", "-1", "+2", "+1"], answer: 2 },
-        { q: "أي التفاعلات التالية يحدث عند المهبط في خلية دانيال (Zn-Cu)؟", options: ["<span class='chem-formula'>Zn → Zn²⁺ + 2e⁻</span>", "<span class='chem-formula'>Cu²⁺ + 2e⁻ → Cu</span>", "<span class='chem-formula'>Cu → Cu²⁺ + 2e⁻</span>", "<span class='chem-formula'>Zn²⁺ + 2e⁻ → Zn</span>"], answer: 1 },
-        { q: "قيمة الجهد المعياري لقطب الهيدروجين تعتمد على:", options: ["تركيز 1 M وضغط 1 atm", "تركيز 0.1 M", "درجة حرارة 0 مئوي", "حجم الوعاء"], answer: 0 },
-        { q: "إذا كانت قيمة E°cell سالبة، فإن التفاعل:", options: ["تلقائي", "غير تلقائي", "في حالة اتزان", "سريع جداً"], answer: 1 },
-        { q: "يمكن حفظ محلول نترات الفضة في وعاء من النحاس؟ (E°Ag > E°Cu)", options: ["نعم", "لا", "يعتمد على التركيز", "فقط في البرد"], answer: 1 },
-        { q: "الجسيمات المسؤولة عن نقل التيار في الأسلاك الخارجية هي:", options: ["الأيونات الموجبة", "الأيونات السالبة", "الإلكترونات", "البروتونات"], answer: 2 },
-        { q: "الجسيمات المسؤولة عن نقل التيار داخل المحلول الإلكتروليتي هي:", options: ["الإلكترونات", "الذرات المتعادلة", "الأيونات", "الفوتونات"], answer: 2 },
-        
-        // 51-60
-        { q: "عند طلاء مفتاح بالذهب، يكون المحلول الإلكتروليتي محتوياً على أيونات:", options: ["الحديد", "النحاس", "الذهب", "الماء فقط"], answer: 2 },
-        { q: "وحدة قياس الشحنة الكهربائية في الكيمياء الكهربائية:", options: ["فولت", "أمبير", "كولوم", "جول"], answer: 2 },
-        { q: "الفاراداي (F) يكافئ شحنة:", options: ["إلكترون واحد", "مول واحد من الإلكترونات", "بروتون واحد", "مول واحد من الذرات"], answer: 1 },
-        { q: "قيمة ثابت فاراداي تقريباً:", options: ["96500 C/mol", "1000 C/mol", "9.81 C/mol", "6.02 x 10²³ C/mol"], answer: 0 },
-        { q: "في التحليل الكهربائي لمحلول <span class='chem-formula'>Na₂SO₄</span>، الغاز المتصاعد عند المهبط هو:", options: ["<span class='chem-formula'>O₂</span>", "<span class='chem-formula'>H₂</span>", "<span class='chem-formula'>SO₂</span>", "<span class='chem-formula'>Na</span> بخار"], answer: 1 },
-        { q: "أي الفلزات التالية لا يتفاعل مع حمض الهيدروكلوريك؟", options: ["<span class='chem-formula'>Mg</span>", "<span class='chem-formula'>Zn</span>", "<span class='chem-formula'>Ag</span>", "<span class='chem-formula'>Al</span>"], answer: 2 },
-        { q: "العامل المختزل في التفاعل <span class='chem-formula'>3CO + Fe₂O₃ → 2Fe + 3CO₂</span> هو:", options: ["<span class='chem-formula'>Fe₂O₃</span>", "<span class='chem-formula'>CO</span>", "<span class='chem-formula'>Fe</span>", "<span class='chem-formula'>CO₂</span>"], answer: 1 },
-        { q: "عدد تأكسد الفوسفور في أيون الفوسفات <span class='chem-formula'>PO₄³⁻</span>:", options: ["+3", "+4", "+5", "-3"], answer: 2 },
-        { q: "نصف تفاعل الاختزال الصحيح لـ <span class='chem-formula'>Cr₂O₇²⁻</span> في وسط حمضي هو:", options: ["يتطلب 3 إلكترونات", "يتطلب 6 إلكترونات", "ينتج أكسجين", "لا يحتاج ماء"], answer: 1 },
-        { q: "المصعد في الخلية الجافة (بطارية غرافيت-خارصين) هو:", options: ["عمود الغرافيت", "وعاء الخارصين", "عجينة MnO₂", "كلوريد الأمونيوم"], answer: 1 },
-
-        // 61-70 (مزيد من التطبيقات والمفاهيم الدقيقة)
-        { q: "تستخدم الحماية المهبطية (Cathodic Protection) لحماية:", options: ["أنابيب النفط والسفن من التآكل", "الطعام من الفساد", "الذهب من الصدأ", "البلاستيك من التحلل"], answer: 0 },
-        { q: "الفلز المضحي (Sacrificial Anode) يجب أن يكون:", options: ["أقل نشاطاً من الفلز المراد حمايته", "أكثر نشاطاً من الفلز المراد حمايته", "له نفس النشاط", "من البلاستيك"], answer: 1 },
-        { q: "في بطارية الليثيوم أيون، تنتقل أيونات الليثيوم أثناء التفريغ من:", options: ["المهبط إلى المصعد", "المصعد إلى المهبط", "تبقى ثابتة", "تخرج من البطارية"], answer: 1 },
-        { q: "جهد الخلية القياسي يعتمد على:", options: ["كمية المحلول", "حجم الأقطاب", "نوع مادتي القطبين", "شكل الوعاء"], answer: 2 },
-        { q: "إذا كان <span class='chem-formula'>A</span> يختزل أيونات <span class='chem-formula'>B</span>، فإن:", options: ["A أقوى كعامل مختزل من B", "B أقوى كعامل مختزل من A", "A و B متساويان", "A عامل مؤكسد قوي"], answer: 0 },
-        { q: "أفضل العوامل المختزلة تقع في .... سلسلة الجهود:", options: ["أعلى (أكثر سلبية)", "أسفل (أكثر إيجابية)", "الوسط", "لا علاقة للموقع"], answer: 0 },
-        { q: "يمكن تحريك محلول بملعقة مصنوعة من فلز معين إذا كان:", options: ["جهد اختزال الملعقة أقل من جهد اختزال أيونات المحلول", "جهد اختزال الملعقة أكبر من جهد اختزال أيونات المحلول", "جهد الخلية الكلي موجب", "الملعقة مصنوعة من الصوديوم"], answer: 1 }, // شرط عدم التفاعل: جهد الملعقة (اختزال) > جهد الأيونات، فالمعلقة لا تتأكسد.
-        { q: "المركم الرصاصي يعتبر بطارية:", options: ["أولية (غير قابلة للشحن)", "ثانوية (قابلة للشحن)", "وقود", "جافة"], answer: 1 },
-        { q: "في عملية التحليل الكهربائي لمحلول <span class='chem-formula'>CuCl₂</span> المركز، ينتج عند المصعد:", options: ["<span class='chem-formula'>O₂</span>", "<span class='chem-formula'>Cl₂</span>", "<span class='chem-formula'>Cu</span>", "<span class='chem-formula'>H₂</span>"], answer: 1 },
-        { q: "السبب في عدم الحصول على الصوديوم عند التحليل الكهربائي لمحلول <span class='chem-formula'>NaCl</span> هو:", options: ["أن جهد اختزال الماء أكبر من جهد اختزال الصوديوم", "أن الصوديوم يتبخر", "أن الكلور يمنع ذلك", "أن الماء يتأكسد"], answer: 0 },
-
-        // 71-80 (تنوع إضافي)
-        { q: "أي مما يلي يعتبر بطارية أولية؟", options: ["بطارية السيارة", "بطارية الهاتف", "بطارية السمع (الخارصين والهواء)", "بطارية الحاسوب"], answer: 2 }, // أو البطارية الجافة القلوية
-        { q: "عدد مولات الإلكترونات اللازمة لاختزال 1 مول من <span class='chem-formula'>Al³⁺</span> إلى <span class='chem-formula'>Al</span>:", options: ["1", "2", "3", "4"], answer: 2 },
-        { q: "التفاعل <span class='chem-formula'>2H₂O → 2H₂ + O₂</span> يحتاج إلى:", options: ["طاقة كهربائية (تحليل)", "يحدث تلقائياً", "عامل مؤكسد فقط", "تبريد"], answer: 0 },
-        { q: "عند طلاء شوكة بالنيكل، يكون المصعد هو:", options: ["الشوكة", "قطب من النيكل", "قطب من الغرافيت", "قطب من الحديد"], answer: 1 },
-        { q: "أي من التفاعلات التالية يمثل نصف تفاعل تأكسد؟", options: ["<span class='chem-formula'>Cl₂ + 2e⁻ → 2Cl⁻</span>", "<span class='chem-formula'>Na⁺ + e⁻ → Na</span>", "<span class='chem-formula'>Zn → Zn²⁺ + 2e⁻</span>", "<span class='chem-formula'>Cu²⁺ + 2e⁻ → Cu</span>"], answer: 2 },
-        { q: "الصدأ هو عبارة عن مركب:", options: ["أكسيد الحديد المائي", "كربونات الحديد", "كبريتيد الحديد", "نترات الحديد"], answer: 0 },
-        { q: "تسرع الأملاح والرطوبة من عملية الصدأ لأنها:", options: ["تعمل كعازل", "تزيد من الموصلية الكهربائية للإلكتروليت", "تمنع وصول الأكسجين", "تقلل من تأكسد الحديد"], answer: 1 },
-        { q: "في خلية الوقود (هيدروجين-أكسجين)، الناتج هو:", options: ["<span class='chem-formula'>CO₂</span>", "<span class='chem-formula'>H₂O</span> وطاقة", "<span class='chem-formula'>SO₂</span>", "<span class='chem-formula'>NO₂</span>"], answer: 1 },
-        { q: "جهد الخلية المعياري هو الفرق بين:", options: ["جهد اختزال المهبط والمصعد", "جهد تأكسد المهبط والمصعد", "كتلة المهبط والمصعد", "تركيز المهبط والمصعد"], answer: 0 },
-        { q: "لحساب جهد الخلية: <span class='chem-formula'>E°cell = </span>", options: ["<span class='chem-formula'>E°(cathode) - E°(anode)</span>", "<span class='chem-formula'>E°(anode) - E°(cathode)</span>", "<span class='chem-formula'>E°(cathode) + E°(anode)</span> (إذا كانا اختزال)", "<span class='chem-formula'>E°(reduction) - E°(oxidation)</span>"], answer: 0 }, // Assuming standard reduction potentials for both
-
-        // 81-90 (تفكير ناقد)
-        { q: "إذا كان جهد الاختزال للعنصر X هو -0.5V وللعنصر Y هو -1.2V، فإن:", options: ["X يختزل Y", "Y يختزل X", "لا يحدث تفاعل", "X عامل مختزل أقوى"], answer: 1 }, // Y (more negative) reduces X
-        { q: "عند التحليل الكهربائي، القطب الذي تزداد كتلته عادة (في حال ترسب فلز) هو:", options: ["المهبط", "المصعد", "كلاهما", "لا أحد"], answer: 0 },
-        { q: "الغاز الذي ينتج عند المصعد في التحليل الكهربائي لمصهور <span class='chem-formula'>Al₂O₃</span> هو:", options: ["الأكسجين", "الهيدروجين", "بخار الألمنيوم", "الكلور"], answer: 0 },
-        { q: "عدد تأكسد الهيدروجين في <span class='chem-formula'>LiH</span>:", options: ["+1", "-1", "0", "+2"], answer: 1 },
-        { q: "عدد تأكسد الأكسجين في <span class='chem-formula'>H₂O₂</span>:", options: ["-2", "-1", "+2", "0"], answer: 1 },
-        { q: "أي الجزيئات التالية يحتوي على ذرة مانحة للإلكترونات (عامل مختزل)؟", options: ["<span class='chem-formula'>F₂</span>", "<span class='chem-formula'>O₂</span>", "<span class='chem-formula'>Mg</span>", "<span class='chem-formula'>Cl₂</span>"], answer: 2 },
-        { q: "المادة التي تكتسب إلكترونات في التفاعل تسمى:", options: ["عامل مختزل", "عامل مؤكسد", "أيون موجب", "محفز"], answer: 1 },
-        { q: "في التفاعل <span class='chem-formula'>Cu + 2Ag⁺ → Cu²⁺ + 2Ag</span>، معادلة الأكسدة هي:", options: ["<span class='chem-formula'>Ag⁺ + e⁻ → Ag</span>", "<span class='chem-formula'>Cu → Cu²⁺ + 2e⁻</span>", "<span class='chem-formula'>Cu²⁺ + 2e⁻ → Cu</span>", "<span class='chem-formula'>Ag → Ag⁺ + e⁻</span>"], answer: 1 },
-        { q: "الخلية التي تحول الطاقة الكيميائية إلى كهربائية بشكل تلقائي:", options: ["غلفانية", "تحليل كهربائي", "إلكتروليتية", "فيزيائية"], answer: 0 },
-        { q: "أي المواد التالية توصل التيار الكهربائي في حالتها الصلبة؟", options: ["<span class='chem-formula'>NaCl</span>", "الغرافيت", "السكر", "الماس"], answer: 1 },
-
-        // 91-100
-        { q: "عند شحن بطارية السيارة، يتم توصيل القطب الموجب للمصدر الخارجي بـ:", options: ["القطب الموجب للبطارية (الذي يصبح مصعداً)", "القطب السالب للبطارية", "جسم السيارة", "الأرض"], answer: 0 }, // الشحن عكس التفريغ. القطب الموجب للبطارية (كان مهبط) يوصل بموجب الشاحن ليصبح مصعد (أكسدة قسرية). Note: Terminology can be tricky. Charger Positive -> Battery Positive (Anode during charge).
-        { q: "في خلية التحليل الكهربائي، القطب المتصل بالطرف السالب للبطارية هو:", options: ["المهبط", "المصعد", "المتعادل", "العازل"], answer: 0 },
-        { q: "لترسيب 2 مول من النحاس من محلول <span class='chem-formula'>CuSO₄</span> نحتاج شحنة مقدارها:", options: ["2F", "4F", "1F", "0.5F"], answer: 1 }, // Cu2+ + 2e -> Cu. 1 mol Cu needs 2F. 2 mol needs 4F.
-        { q: "زيادة تركيز المواد المتفاعلة في خلية غلفانية عادة ما يؤدي إلى:", options: ["زيادة جهد الخلية (لحظياً)", "نقصان جهد الخلية", "عكس التيار", "توقف التفاعل"], answer: 0 },
-        { q: "العنصر الذي له أقل ميل لكسب الإلكترونات:", options: ["الفلور", "الليثيوم", "الكلور", "الأكسجين"], answer: 1 },
-        { q: "عند استخدام أقطاب خاملة (بلاتين) في تحليل محلول <span class='chem-formula'>CuSO₄</span>، يتصاعد عند المصعد:", options: ["غاز الأكسجين", "غاز الهيدروجين", "بخار الكبريت", "النحاس"], answer: 0 },
-        { q: "تفاعل التأكسد والاختزال الذاتي يحدث عندما:", options: ["تتأكسد وتختزل نفس المادة في آن واحد", "تتفاعل مادتان مختلفتان", "لا يحدث انتقال إلكترونات", "يحدث في وسط متعادل فقط"], answer: 0 },
-        { q: "عدد تأكسد اليود في <span class='chem-formula'>HIO₄</span> هو:", options: ["+1", "+3", "+5", "+7"], answer: 3 },
-        { q: "إذا علمت أن <span class='chem-formula'>A</span> يتفاعل مع محلول <span class='chem-formula'>B²⁺</span> ولا يتفاعل مع <span class='chem-formula'>C²⁺</span>، فإن الترتيب حسب النشاط:", options: ["C > A > B", "A > B > C", "B > A > C", "C > B > A"], answer: 0 }, // A > B. C > A (since A doesn't react with C). So C > A > B.
-        { q: "ما هي وحدة قياس جهد الخلية؟", options: ["جول", "فولت", "واط", "أمبير"], answer: 1 }
-    ];
-
-    // دالة لخلط الأسئلة (اختياري)
-    function shuffle(array) {
-        for (let i = array.length - 1; i > 0; i--) {
-            const j = Math.floor(Math.random() * (i + 1));
-            [array[i], array[j]] = [array[j], array[i]];
+    function showResults() {
+        var x = document.getElementById("results");
+        if (x.style.display === "block") {
+            x.style.display = "none";
+        } else {
+            x.style.display = "block";
+            window.scrollTo(0, document.body.scrollHeight);
         }
-        return array;
     }
-
-    // عرض الأسئلة
-    function displayQuestions() {
-        const container = document.getElementById('quiz-container');
-        questions.forEach((q, index) => {
-            const qDiv = document.createElement('div');
-            qDiv.classList.add('question-box');
-            
-            const title = document.createElement('div');
-            title.classList.add('question-title');
-            title.innerHTML = `${index + 1}. ${q.q}`;
-            qDiv.appendChild(title);
-
-            const ul = document.createElement('ul');
-            ul.classList.add('options');
-
-            q.options.forEach((opt, i) => {
-                const li = document.createElement('li');
-                li.classList.add('option');
-                li.innerHTML = `<input type="radio" name="q${index}" value="${i}"> ${opt}`;
-                ul.appendChild(li);
-            });
-
-            qDiv.appendChild(ul);
-            container.appendChild(qDiv);
-        });
-    }
-
-    // حساب النتيجة
-    function calculateScore() {
-        let score = 0;
-        questions.forEach((q, index) => {
-            const options = document.getElementsByName(`q${index}`);
-            const qBox = document.querySelectorAll('.question-box')[index];
-            const optionEles = qBox.querySelectorAll('.option');
-            
-            let selected = -1;
-            options.forEach((opt) => {
-                if (opt.checked) selected = parseInt(opt.value);
-                opt.disabled = true; // تعطيل التغيير بعد التسليم
-            });
-
-            // تلوين الإجابات
-            if (selected === q.answer) {
-                score++;
-                optionEles[selected].classList.add('correct');
-            } else {
-                if (selected !== -1) optionEles[selected].classList.add('wrong');
-                optionEles[q.answer].classList.add('correct'); // إظهار الإجابة الصحيحة
-            }
-        });
-
-        const resultBox = document.getElementById('result');
-        resultBox.style.display = 'block';
-        resultBox.innerHTML = `نتيجتك: ${score} من ${questions.length}`;
-        resultBox.style.color = score >= 50 ? '#27ae60' : '#c0392b';
-        
-        window.scrollTo(0, document.body.scrollHeight);
-    }
-
-    // تهيئة الاختبار عند التحميل
-    window.onload = displayQuestions;
-
 </script>
 
 </body>
